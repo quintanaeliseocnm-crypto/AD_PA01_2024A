@@ -35,13 +35,6 @@
           <img src="https://github.com/quintanaeliseocnm-crypto.png" width="80" alt="Eliseo Quintana"/><br/>
           <sub><b>Eliseo Quintana</b></sub>
         </a>
-      </td>
-      <td align="center">
-        <a href="https://github.com/rk2k33">
-          <img src="https://github.com/rk2k33.png" width="80" alt="David Mejía N."/><br/>
-          <sub><b>David Mejía N. (Repositorio Base)</b></sub>
-        </a>
-      </td>
     </tr>
   </table>
 </div>
