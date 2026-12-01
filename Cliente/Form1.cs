@@ -175,8 +175,8 @@ namespace Cliente
             CerrarConexion();
         }
 
-        //Cierra de forma segura el flujo de datos y el cliente TCO si están activos,
-        //y limpia las referencias para liberar recursos de red. 
+        // Cierra de forma segura el flujo de datos y el cliente TCP si están activos,
+        // y limpia las referencias para liberar recursos de red
         private void CerrarConexion()
         {
             flujoRed?.Close();

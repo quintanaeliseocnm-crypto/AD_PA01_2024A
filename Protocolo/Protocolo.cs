@@ -118,7 +118,7 @@ namespace Protocolo
         // Arma el pedido, lo transmite al servidor por el flujo TCP y deja lista la respuesta recibida
         public bool HazOperacion(NetworkStream flujoRed, string comando, string[] parametros = null)
         {
-            // Verifica que el flujo de red exista y esté habilitado para lectura y escritura antes de transmitir.
+            // Verifica que el flujo de red exista y esté habilitado para lectura y escritura antes de transmitir
             if (flujoRed == null || !flujoRed.CanWrite || !flujoRed.CanRead)
             {
                 EstadoRespuesta = ESTADO_NOK;
@@ -131,8 +131,7 @@ namespace Protocolo
                 Pedido pedido = new Pedido
                 {
                     Comando = comando,
-                    // Si no se reciben parámetros (null), inicializa un arreglo vacío para
-                    //evitar errores de referencia nula.
+                    // Si no se reciben parámetros (null), inicializa un arreglo vacío para evitar errores de referencia nula
                     Parametros = parametros ?? new string[0]
                 };
 

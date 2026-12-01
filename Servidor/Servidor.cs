@@ -65,8 +65,8 @@ namespace Servidor
             }
             finally
             {
-                // Se detinene el escuchador únicamente si llegí a incializarse, lo cual, eviat errores por
-                //referencia nula ya que el signo ? puede ser Operadora condicional nulo o Operadora nula condicional
+                // Se detiene el escuchador únicamente si llegó a inicializarse, lo cual evita errores por
+                // referencia nula gracias al operador condicional nulo (?.)
                 escuchador?.Stop();
             }
         }
@@ -112,7 +112,7 @@ namespace Servidor
             }
             finally
             {
-                //Se libera el flujo y el socket del cliente al terminar, verificando primero que no sean nulos
+                // Se libera el flujo y el socket del cliente al terminar, verificando primero que no sean nulos
                 flujoRed?.Close();
                 cliente?.Close();
             }
