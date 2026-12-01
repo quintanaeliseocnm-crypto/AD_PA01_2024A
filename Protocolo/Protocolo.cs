@@ -80,7 +80,7 @@ namespace Protocolo
     // Centraliza la comunicación y las reglas del protocolo para que Cliente y Servidor no dependan de Pedido ni Respuesta
     public class Protocolo
     {
-        public const int PUERTO_RED = 8080;
+        public const int PUERTO_RED = 5000;
         public const int TAMANO_BUFFER = 1024;
 
         public const string ESTADO_OK = "OK";

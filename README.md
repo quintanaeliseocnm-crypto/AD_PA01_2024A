@@ -36,12 +36,6 @@
           <sub><b>Eliseo Quintana</b></sub>
         </a>
       </td>
-      <td align="center">
-        <a href="https://github.com/rk2k33">
-          <img src="https://github.com/rk2k33.png" width="80" alt="David Mejía N."/><br/>
-          <sub><b>David Mejía N. (Repositorio Base)</b></sub>
-        </a>
-      </td>
     </tr>
   </table>
 </div>
@@ -93,7 +87,7 @@ Implementar y gestionar con control de versiones una aplicación distribuida que
 │   └── Protocolo.cs → Clases Pedido, Respuesta y clase principal Protocolo
 │
 ├── Servidor → Aplicación de consola multihilo (.NET Framework 4.7.2)
-│   └── Servidor.cs → Escucha TCP en puerto 8080 y atención de clientes concurrentes
+│   └── Servidor.cs → Escucha TCP en puerto 5000 y atención de clientes concurrentes
 │
 └── PruebaAcumulativa01_2024A.sln → Archivo de solución de Visual Studio
 ```
@@ -158,7 +152,7 @@ Sigue estos pasos para compilar y ejecutar el sistema en tu entorno local:
 | 1 | Creación de la clase `Protocolo` usando internamente `Pedido` y `Respuesta` | ✅ Terminado |
 | 2 | Implementación de `HazOperacion` y `ResolverPedido` dentro de `Protocolo` | ✅ Terminado |
 | 3 | Actualización de `Cliente` y `Servidor` para depender únicamente de `Protocolo` | ✅ Terminado |
-| 4 | Corrección de puerto en consola (`8080`), manejo de `IOException` y sincronización con `lock` en el servidor | ✅ Terminado |
+| 4 | Unificación de puerto libre (`5000`), manejo de `IOException` y sincronización con `lock` en el servidor | ✅ Terminado |
 | 5 | Corrección del cierre prematuro de sockets en bloques `finally` del cliente | ✅ Terminado |
 | 6 | Aplicación de convenciones de codificación, constantes simbólicas y comentarios por secciones | ✅ Terminado |
 
